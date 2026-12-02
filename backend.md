@@ -66,3 +66,12 @@ parancs létrehozása
     php artisan make:command CreateServiceCommand
 
 
+# Test
+
+## 2026-12-01
+
+	php artisan make:test DiscountTest --unit 
+
+	php artisan test
+
+	php artisan test --filter=test_neve

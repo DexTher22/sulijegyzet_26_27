@@ -160,12 +160,18 @@ https://github.com/oktatapi/humerlar
 
 https://github.com/DexTher22/humerDesktopFX
 
+# Mobil
 
 ## 2026-11-26
 
 ### stilus
 
 npx create-expo-app stilus --template blank
+
+Függöségek:  
+npx expo install react-dom react-native-web
+
+
 
 
 
